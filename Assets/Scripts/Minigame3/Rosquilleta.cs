@@ -17,10 +17,20 @@ public class Rosquilleta : MonoBehaviour
 
     private SpriteRenderer spriteRenderer;
 
+    AudioSource audioSource;
+    public AudioClip amasarClip;
+    public AudioClip romperClip;
+
+    // Cooldown del sonido de amasar
+    public float cooldownAmasar = 0.5f;
+    private float tiempoUltimoSonidoAmasar = -Mathf.Infinity;
+
+
     void Start()
     {
         spriteRenderer = GetComponent<SpriteRenderer>();
         escalaInicial = transform.localScale;
+        audioSource = gameObject.GetComponent<AudioSource>();
     }
 
     void OnMouseDown()
@@ -44,6 +54,13 @@ public class Rosquilleta : MonoBehaviour
         {
             EstirarMasa(distanciaX);
             posicionRatonAnterior = posicionRatonActual;
+
+            // Solo suena si ha pasado el cooldown
+            if (Time.time >= tiempoUltimoSonidoAmasar + cooldownAmasar)
+            {
+                audioSource.PlayOneShot(amasarClip);
+                tiempoUltimoSonidoAmasar = Time.time;
+            }
         }
     }
 
@@ -84,6 +101,7 @@ public class Rosquilleta : MonoBehaviour
     {
         estaRota = true;
         estaLista = false;
+        audioSource.PlayOneShot(romperClip);
         
         //temporal: tintar de rojo cuando se rompe, aqui se cambiara el sprite
         spriteRenderer.color = new Color(1f, 0.5f, 0.5f); 

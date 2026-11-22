@@ -7,6 +7,7 @@ public class StartDialogueOnSecondsAfterLoad : MonoBehaviour
     [SerializeField] float seconds;
     [SerializeField] Dialogo dialogo;
     [SerializeField] string nombre;
+    public bool isEndingSequence;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
@@ -21,6 +22,9 @@ public class StartDialogueOnSecondsAfterLoad : MonoBehaviour
 
     void AccionesAlTerminar()
     {
+        if(!isEndingSequence)
         GameObject.FindWithTag("GameManager").GetComponent<SceneChanger>().ChangeScene("SampleScene");
+        else
+        GameObject.FindWithTag("GameManager").GetComponent<SceneChanger>().ChangeScene("MainMenu");
     }
 }

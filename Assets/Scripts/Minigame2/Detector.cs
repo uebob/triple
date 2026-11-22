@@ -2,12 +2,25 @@ using UnityEngine;
 
 public class Detector : MonoBehaviour
 {
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
     [SerializeField] private ManagerMin2 manager;
+    AudioSource audioSource;
+    public AudioClip clip;
+
+    // Rango del pitch aleatorio
+    public float pitchMinimo = 0.9f;
+    public float pitchMaximo = 1.1f;
+
+    void Start()
+    {
+        audioSource = gameObject.GetComponent<AudioSource>();
+    }
     
     void OnTriggerEnter2D(Collider2D collider)
     {
         if(GameObject.FindWithTag("ManagerMinijuego1").GetComponent<ManagerMin2>().stopSpawn) return;
+
+        audioSource.pitch = Random.Range(pitchMinimo, pitchMaximo);
+        audioSource.PlayOneShot(clip);
         
         Debug.Log("S");
         if (collider.gameObject.CompareTag("Naranjas"))

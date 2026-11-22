@@ -11,11 +11,18 @@ public class NPCAlcalde : MonoBehaviour
     public Dialogo dialogoPorDefecto;
     public Dialogo dialogoFinal;
     public string sceneChangeName = null;
+    AudioSource audioSource;
+    public AudioClip clip;
+    void Start()
+    {
+        audioSource = gameObject.GetComponent<AudioSource>();
+    }
 
     private void OnMouseUp()
     {
         if(DialogueManager.Instancia.isOnDialogue) return;
 
+        audioSource.PlayOneShot(clip);
         Dialogo dialogoAUsar;
         if (DialogueManager.Instancia.gameObject.GetComponent<GameManager>().completados[0] && 
             DialogueManager.Instancia.gameObject.GetComponent<GameManager>().completados[1] && 

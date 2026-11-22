@@ -330,6 +330,7 @@ MonoBehaviour:
   seconds: 1
   dialogo: {fileID: 11400000, guid: fb26daa437ebb2b4da12074d9cc0d2ed, type: 2}
   nombre: final
+  isEndingSequence: 1
 --- !u!1 &201055766
 GameObject:
   m_ObjectHideFlags: 0

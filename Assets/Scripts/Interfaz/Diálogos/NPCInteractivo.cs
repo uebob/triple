@@ -11,10 +11,18 @@ public class NPCInteractivo : MonoBehaviour
     public Dialogo dialogoPorDefecto;
     public Dialogo dialogoMisionCompletada;
     public string sceneChangeName = null;
+    AudioSource audioSource;
+    public AudioClip clip;
+    void Start()
+    {
+        audioSource = gameObject.GetComponent<AudioSource>();
+    }
 
     private void OnMouseUp()
     {
         if(DialogueManager.Instancia.isOnDialogue) return;
+
+        audioSource.PlayOneShot(clip);
 
         Dialogo dialogoAUsar;
         if (false) //cambiar luego cuando existan las flags

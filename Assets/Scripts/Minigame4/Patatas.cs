@@ -6,11 +6,14 @@ public class Patatas : MonoBehaviour
     public int delay = 10;
     public int estadoActual = 0;
     public ManagerMinijuego4 manager4;
+    AudioSource audioSource;
+    public AudioClip removerClip;
 
     private bool estaRemoviendo = false;
     void Start()
     {
         StartCoroutine(Cocinar());
+        audioSource = gameObject.GetComponent<AudioSource>();
     }
 
     // Update is called once per frame
@@ -45,6 +48,7 @@ public class Patatas : MonoBehaviour
     }
     public void removerPatatas()
     {
+        audioSource.PlayOneShot(removerClip);
         estaRemoviendo = true;
         gameObject.GetComponent<SpriteRenderer>().sprite = estados[4];
         StartCoroutine(Esperar());

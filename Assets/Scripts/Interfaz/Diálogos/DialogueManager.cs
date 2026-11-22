@@ -19,6 +19,18 @@ public class DialogueManager : MonoBehaviour
     private Action onDialogoTerminado;
     public bool isOnDialogue = false;
 
+    AudioSource audioSource;
+    public AudioClip clip;
+
+    // Rango del pitch aleatorio
+    public float pitchMinimo = 0.9f;
+    public float pitchMaximo = 1.1f;
+
+    void Start()
+    {
+        audioSource = gameObject.GetComponent<AudioSource>();
+    }
+
     private void Awake()
     {
         if (Instancia == null) Instancia = this;
@@ -64,6 +76,10 @@ public class DialogueManager : MonoBehaviour
         foreach (char letra in lineasActuales[indiceLinea].ToCharArray())
         {
             textoDialogo.text += letra;
+
+            audioSource.pitch = UnityEngine.Random.Range(pitchMinimo, pitchMaximo);
+            audioSource.PlayOneShot(clip);
+
             yield return new WaitForSeconds(velocidadEscritura);
         }
         

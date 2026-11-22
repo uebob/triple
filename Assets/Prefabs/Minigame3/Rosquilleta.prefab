@@ -158,3 +158,5 @@ MonoBehaviour:
   limiteRoturaX: 3
   estaLista: 0
   estaRota: 0
+  amasarClip: {fileID: 0}
+  romperClip: {fileID: 8300000, guid: e67ec30eb747dc243980e1a1300afd49, type: 3}
