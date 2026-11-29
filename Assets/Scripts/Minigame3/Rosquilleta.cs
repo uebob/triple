@@ -94,7 +94,6 @@ public class Rosquilleta : MonoBehaviour
     void MasaLista()
     {
         estaLista = true;
-        spriteRenderer.color = new Color(0.5f, 1f, 0.5f);
     }
 
     void RomperMasa()
@@ -102,8 +101,5 @@ public class Rosquilleta : MonoBehaviour
         estaRota = true;
         estaLista = false;
         audioSource.PlayOneShot(romperClip);
-        
-        //temporal: tintar de rojo cuando se rompe, aqui se cambiara el sprite
-        spriteRenderer.color = new Color(1f, 0.5f, 0.5f); 
     }
 }
