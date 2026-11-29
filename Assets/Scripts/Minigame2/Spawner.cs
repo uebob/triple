@@ -30,7 +30,21 @@ public class Spawner : MonoBehaviour
     void SpawnearObjetos()
     {
         
-        int i = Random.Range(0, 3);
+        int i = Random.Range(0, 10);
+
+        if(i > 8)
+        {
+            i = 2;
+        }
+        else if (i >= 5)
+        {
+            i = 1;
+        }
+        else
+        {
+            i = 0;
+        }
+
             if (prefabs[i] != null)
             {
                 
