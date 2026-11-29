@@ -13,4 +13,5 @@ MonoBehaviour:
   m_Name: Introduccion
   m_EditorClassIdentifier: Assembly-CSharp::Dialogo
   lineas:
-  - "Parece que a\xFAn hay alguna rosquilleta sin amasar lo suficiente..."
+  - "\xA1Bien! Vamos a amasar las rosquilletas."
+  - "Arriba tienes una con el tama\xF1o perfecto. Intenta hacerlas parecidas y av\xEDsame cuando est\xE9s listo."

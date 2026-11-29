@@ -1,3 +1,5 @@
+using System;
+using Unity.Tutorials.Editor;
 using UnityEngine;
 
 public class Rosquilleta : MonoBehaviour
@@ -10,7 +12,6 @@ public class Rosquilleta : MonoBehaviour
     private Vector3 escalaInicial;
     private Vector3 posicionRatonAnterior;
     
-    // Estados
     private bool estaAmasando = false;
     public bool estaLista = false;
     public bool estaRota = false;
@@ -21,9 +22,10 @@ public class Rosquilleta : MonoBehaviour
     public AudioClip amasarClip;
     public AudioClip romperClip;
 
-    // Cooldown del sonido de amasar
     public float cooldownAmasar = 0.5f;
     private float tiempoUltimoSonidoAmasar = -Mathf.Infinity;
+
+    [SerializeField] GameObject rodillo;
 
 
     void Start()
@@ -31,6 +33,7 @@ public class Rosquilleta : MonoBehaviour
         spriteRenderer = GetComponent<SpriteRenderer>();
         escalaInicial = transform.localScale;
         audioSource = gameObject.GetComponent<AudioSource>();
+        rodillo.SetActive(false);
     }
 
     void OnMouseDown()
@@ -44,6 +47,8 @@ public class Rosquilleta : MonoBehaviour
     void OnMouseDrag()
     {
         if (!estaAmasando || estaRota) return;
+
+        rodillo.SetActive(true);
 
         Vector3 posicionRatonActual = Camera.main.ScreenToWorldPoint(Input.mousePosition);
         
@@ -67,6 +72,7 @@ public class Rosquilleta : MonoBehaviour
     void OnMouseUp()
     {
         estaAmasando = false;
+        rodillo.SetActive(false);
     }
 
     void EstirarMasa(float cantidad)
