@@ -4683,7 +4683,7 @@ MonoBehaviour:
   dialogoPorDefecto: {fileID: 11400000, guid: a677ce001836152498ac45a7299522fb, type: 2}
   dialogoFinal: {fileID: 11400000, guid: 0a86ae1be8db7c64ca8a62c2984ac174, type: 2}
   sceneChangeName: FinalScene
-  clip: {fileID: 8300000, guid: 421e9b829d4cffd438ae6257fc01f51f, type: 3}
+  clip: {fileID: 8300000, guid: 51a6b2d8e73740940a70d6f818fa2992, type: 3}
 --- !u!82 &2104345790
 AudioSource:
   m_ObjectHideFlags: 0
