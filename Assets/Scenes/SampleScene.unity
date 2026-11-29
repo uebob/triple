@@ -475,9 +475,10 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::NPCInteractivo
   nombre: "se\xF1or rosquilletas"
   dialogoPorDefecto: {fileID: 11400000, guid: 611a5e536267f7249a3e048584b67c94, type: 2}
-  dialogoMisionCompletada: {fileID: 11400000, guid: 1b204728ec087e941ac76c1b2d05a5de, type: 2}
+  dialogoMisionCompletada: {fileID: 11400000, guid: 27cb8cac970da39438a44fcd05324c22, type: 2}
   sceneChangeName: Minigame3
   clip: {fileID: 8300000, guid: 51a6b2d8e73740940a70d6f818fa2992, type: 3}
+  tipo: 2
 --- !u!61 &264103840
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -1637,6 +1638,7 @@ MonoBehaviour:
   dialogoMisionCompletada: {fileID: 11400000, guid: 1b204728ec087e941ac76c1b2d05a5de, type: 2}
   sceneChangeName: Minigame1
   clip: {fileID: 8300000, guid: 51a6b2d8e73740940a70d6f818fa2992, type: 3}
+  tipo: 1
 --- !u!61 &768501979
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -2868,9 +2870,10 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::NPCInteractivo
   nombre: "se\xF1or naranjas"
   dialogoPorDefecto: {fileID: 11400000, guid: 20bdc71921fb1394a86cff3db2e42b1e, type: 2}
-  dialogoMisionCompletada: {fileID: 11400000, guid: 1b204728ec087e941ac76c1b2d05a5de, type: 2}
+  dialogoMisionCompletada: {fileID: 11400000, guid: 439f3d5d8b816b44f806778e8e401aa2, type: 2}
   sceneChangeName: Minigame2
   clip: {fileID: 8300000, guid: 51a6b2d8e73740940a70d6f818fa2992, type: 3}
+  tipo: 3
 --- !u!61 &1262331112
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -3515,9 +3518,10 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::NPCInteractivo
   nombre: "se\xF1ora patata"
   dialogoPorDefecto: {fileID: 11400000, guid: dc759e847ddde8649866dd3c9181a44f, type: 2}
-  dialogoMisionCompletada: {fileID: 11400000, guid: 1b204728ec087e941ac76c1b2d05a5de, type: 2}
+  dialogoMisionCompletada: {fileID: 11400000, guid: 0a5a046cce1e1cd4094431df839f3855, type: 2}
   sceneChangeName: Minigame4
   clip: {fileID: 8300000, guid: 51a6b2d8e73740940a70d6f818fa2992, type: 3}
+  tipo: 0
 --- !u!61 &1492832304
 BoxCollider2D:
   m_ObjectHideFlags: 0

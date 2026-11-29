@@ -3,6 +3,9 @@ using Unity.VectorGraphics;
 using UnityEngine;
 // Fíjate que hemos quitado el "using UnityEngine.Events"
 
+public enum NPC{
+    Patatas, Paella, Rosquilletas, Naranjas
+}
 public class NPCInteractivo : MonoBehaviour
 {
     
@@ -13,6 +16,7 @@ public class NPCInteractivo : MonoBehaviour
     public string sceneChangeName = null;
     AudioSource audioSource;
     public AudioClip clip;
+    public NPC tipo;
     void Start()
     {
         audioSource = gameObject.GetComponent<AudioSource>();
@@ -25,9 +29,13 @@ public class NPCInteractivo : MonoBehaviour
         audioSource.PlayOneShot(clip);
 
         Dialogo dialogoAUsar;
-        if (false) //cambiar luego cuando existan las flags
+
+        if ((tipo==NPC.Paella && DialogueManager.Instancia.gameObject.GetComponent<GameManager>().completados[0]) || 
+            (tipo==NPC.Naranjas && DialogueManager.Instancia.gameObject.GetComponent<GameManager>().completados[1]) ||
+            (tipo==NPC.Rosquilletas && DialogueManager.Instancia.gameObject.GetComponent<GameManager>().completados[2]) ||
+            (tipo==NPC.Patatas && DialogueManager.Instancia.gameObject.GetComponent<GameManager>().completados[3]))
         {
-            //dialogoAUsar = dialogoMisionCompletada;
+            dialogoAUsar = dialogoMisionCompletada;
         }
         else
         {
@@ -38,9 +46,11 @@ public class NPCInteractivo : MonoBehaviour
 
     private void AccionesAlTerminar()
     {
-        if(!string.IsNullOrEmpty(sceneChangeName))
-        {
+        var c = DialogueManager.Instancia.GetComponent<GameManager>().completados;
+        bool completado = (tipo == NPC.Paella && c[0]) || (tipo == NPC.Naranjas && c[1])
+                    || (tipo == NPC.Rosquilletas && c[2]) || (tipo == NPC.Patatas && c[3]);
+
+        if (!string.IsNullOrEmpty(sceneChangeName) && !completado)
             GameObject.FindWithTag("GameManager").GetComponent<SceneChanger>().ChangeScene(sceneChangeName);
-        }
     }
 }
