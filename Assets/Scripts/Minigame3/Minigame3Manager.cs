@@ -8,11 +8,13 @@ public class Minigame3Manager : MonoBehaviour
     public Dialogo dialogoFaltaAmasar;
     public Dialogo dialogoPerdido;
     public Dialogo dialogoGanado;
+    public Dialogo dialogoIntro;
     private bool won = false;
 
     void Start()
     {
         prefabRosquilletas = GameObject.FindGameObjectsWithTag("Rosquilleta");
+        DialogueManager.Instancia.IniciarDialogo(dialogoIntro, "MINIJUEGOMANAGER3");
     }
 
     public void Cocinar()
@@ -57,7 +59,7 @@ public class Minigame3Manager : MonoBehaviour
 
     void Lose()
     {
-        DialogueManager.Instancia.IniciarDialogo(dialogoPerdido, "MINIJUEGOMANAGER1", AccionesAlPerder);
+        DialogueManager.Instancia.IniciarDialogo(dialogoPerdido, "MINIJUEGOMANAGER3", AccionesAlPerder);
     }
 
     private void AccionesAlPerder()
@@ -67,7 +69,7 @@ public class Minigame3Manager : MonoBehaviour
 
     void Win()
     {
-        DialogueManager.Instancia.IniciarDialogo(dialogoGanado, "MINIJUEGOMANAGER1", AccionesAlGanar);
+        DialogueManager.Instancia.IniciarDialogo(dialogoGanado, "MINIJUEGOMANAGER3", AccionesAlGanar);
     }
 
     private void AccionesAlGanar()
