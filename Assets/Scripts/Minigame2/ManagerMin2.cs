@@ -11,8 +11,8 @@ public class ManagerMin2 : MonoBehaviour
 
     void Update()
     {
-        textoNaranjas.text = "Naranjas: "+ naranjas + "/15";
-        if (naranjas >= 15)
+        textoNaranjas.text = "Naranjas: "+ naranjas + "/10";
+        if (naranjas >= 10)
         {
             stopSpawn=true;
             if(!won)
