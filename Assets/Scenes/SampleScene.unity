@@ -205,7 +205,7 @@ Transform:
   m_GameObject: {fileID: 43497669}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 32.75, y: -0.25, z: 0}
+  m_LocalPosition: {x: 36, y: 0.16, z: 0}
   m_LocalScale: {x: 0.39896, y: 0.39896, z: 0.39896}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -593,7 +593,7 @@ Transform:
   m_GameObject: {fileID: 264103838}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -12.63, y: 0.05, z: 0}
+  m_LocalPosition: {x: -17.8, y: -0.16, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -1184,7 +1184,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 545412280f4f7d74b82800fffe5681f9, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DesplazamientoLateral
-  distancia: 16.5
+  distancia: 18
   posActual: 0
   clip: {fileID: 8300000, guid: 84572319038bc62439e0f03fb332705a, type: 3}
 --- !u!82 &519420034
@@ -1752,7 +1752,7 @@ Transform:
   m_GameObject: {fileID: 768501977}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -25.36, y: -0.83447, z: 0}
+  m_LocalPosition: {x: -31.2, y: -1.2, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -2986,7 +2986,7 @@ Transform:
   m_GameObject: {fileID: 1262331110}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 26.38, y: -1.33, z: 0}
+  m_LocalPosition: {x: 33.1, y: -1.85, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -3633,7 +3633,7 @@ Transform:
   m_GameObject: {fileID: 1492832302}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 12.13, y: 1.68, z: 0}
+  m_LocalPosition: {x: 16.37, y: -1.83, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -4269,7 +4269,7 @@ Transform:
   m_GameObject: {fileID: 1968447414}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 16.91, y: -0.22, z: 0}
+  m_LocalPosition: {x: 17.8, y: -0.01, z: 0}
   m_LocalScale: {x: 0.39896, y: 0.39896, z: 0.39896}
   m_ConstrainProportionsScale: 0
   m_Children: []
