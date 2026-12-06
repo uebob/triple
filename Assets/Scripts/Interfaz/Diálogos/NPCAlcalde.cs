@@ -1,5 +1,3 @@
-using Unity.Tutorials.Editor;
-using Unity.VectorGraphics;
 using UnityEngine;
 // Fíjate que hemos quitado el "using UnityEngine.Events"
 
