@@ -1,18 +1,19 @@
 using UnityEngine;
 using TMPro;
+using Unity.VisualScripting;
 public class TextoObjetivos : MonoBehaviour
 {
-    public TMP_Text texto;
+    public TMP_Text texto1;
+    public TMP_Text texto2;
+    public TMP_Text texto3;
+    public TMP_Text texto4;
     public GameManager GM;
     void Update()
     {
-        
-        
-        texto.text = "Minijuego 1 " + GM.completados[0] +
-        "\n Minijuego 2 " + GM.completados[1] +
-        "\n Minijuego 3 " + GM.completados[2] +
-        "\n Minijuego 4 "+ GM.completados[3] ;
-        
+        if(GM.completados[0]) texto1.fontStyle |= FontStyles.Strikethrough;
+        if(GM.completados[1]) texto2.fontStyle |= FontStyles.Strikethrough;
+        if(GM.completados[2]) texto3.fontStyle |= FontStyles.Strikethrough;
+        if(GM.completados[3]) texto4.fontStyle |= FontStyles.Strikethrough;
     }
     void Start()
     {

@@ -1,0 +1,265 @@
+fileFormatVersion: 2
+guid: 24c11c0430a87304c97a7a41b01ce29d
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4247398880937020137
+    second: patatas_0
+  - first:
+      213: 4336046107404864242
+    second: patatas_1
+  - first:
+      213: 2840201484182887910
+    second: patatas_2
+  - first:
+      213: 3623967911889420960
+    second: patatas_3
+  - first:
+      213: -6233092457212339440
+    second: patatas_4
+  - first:
+      213: 1217302312339124359
+    second: patatas_5
+  - first:
+      213: 7997453480899125958
+    second: patatas_6
+  - first:
+      213: 6331169170217299315
+    second: patatas_7
+  - first:
+      213: 2309175341502111371
+    second: patatas_8
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: patatas_0
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 1677
+        width: 1019
+        height: 1095
+      alignment: 9
+      pivot: {x: 0.49450275, y: 0.5067737}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7157b52b8353e05c0800000000000000
+      internalID: -4247398880937020137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: patatas_3
+      rect:
+        serializedVersion: 2
+        x: 1448
+        y: 1686
+        width: 1019
+        height: 1072
+      alignment: 9
+      pivot: {x: 0.495, y: 0.515}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a245918d9bea4230800000000000000
+      internalID: 3623967911889420960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: patatas_6
+      rect:
+        serializedVersion: 2
+        x: 122
+        y: 125
+        width: 1028
+        height: 1107
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c224bc8199acfe60800000000000000
+      internalID: 7997453480899125958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: patatas_7
+      rect:
+        serializedVersion: 2
+        x: 1430
+        y: 133
+        width: 1028
+        height: 1109
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37de4bbf0d4dcd750800000000000000
+      internalID: 6331169170217299315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: patatas_8
+      rect:
+        serializedVersion: 2
+        x: 3065
+        y: 100
+        width: 1028
+        height: 1102
+      alignment: 9
+      pivot: {x: 0.49879664, y: 0.5032038}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8e13521db6db0020800000000000000
+      internalID: 2309175341502111371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 1c53c3f3e9bbda14abbd809fbf4a7d60
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      patatas_0: -4247398880937020137
+      patatas_1: 4336046107404864242
+      patatas_2: 2840201484182887910
+      patatas_3: 3623967911889420960
+      patatas_4: -6233092457212339440
+      patatas_5: 1217302312339124359
+      patatas_6: 7997453480899125958
+      patatas_7: 6331169170217299315
+      patatas_8: 2309175341502111371
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

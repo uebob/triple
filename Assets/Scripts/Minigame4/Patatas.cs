@@ -12,7 +12,6 @@ public class Patatas : MonoBehaviour
     private bool estaRemoviendo = false;
     void Start()
     {
-        StartCoroutine(Cocinar());
         audioSource = gameObject.GetComponent<AudioSource>();
     }
 
@@ -57,6 +56,11 @@ public class Patatas : MonoBehaviour
     {
         yield return new WaitForSeconds(2);
         estaRemoviendo = false;
+    }
+
+    public void EmpezarCocinar()
+    {
+        StartCoroutine(Cocinar());
     }
     
 }

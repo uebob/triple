@@ -14,7 +14,7 @@ public class Minijuego1Manager : MonoBehaviour
 
     void Update()
     {
-        textoVidas.text = "Vidas: " + vidas + "     coorectas:" + correctas;
+        textoVidas.text = "Vidas: " + vidas;
 
         if(correctas>=objetivos)
         {

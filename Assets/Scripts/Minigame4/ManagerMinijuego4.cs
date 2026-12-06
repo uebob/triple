@@ -17,6 +17,7 @@ public class ManagerMinijuego4 : MonoBehaviour
     public Dialogo dialogoQuemadas;
     public Dialogo dialogoCocinadas;
     public Dialogo dialogoDemasiadoPronto;
+    public Dialogo dialogoIntro;
     public bool actualizar = true;
 
 
@@ -25,7 +26,7 @@ public class ManagerMinijuego4 : MonoBehaviour
          if(!botonSacar.activeSelf) botonSacar.SetActive(true);
         if(botonRemover.activeSelf) botonRemover.SetActive(false);
 
-        StartCoroutine(RemoverCount());
+        DialogueManager.Instancia.IniciarDialogo(dialogoIntro, "MINIJUEGOMANAGER1", EmpezarTimer);
     }
 
     void Win()
@@ -86,5 +87,11 @@ public class ManagerMinijuego4 : MonoBehaviour
     private void AccionesAlPerder()
     {
         GameObject.FindWithTag("GameManager").GetComponent<SceneChanger>().ChangeScene("Minigame4");
+    }
+
+    public void EmpezarTimer()
+    {
+        StartCoroutine(RemoverCount());
+        GameObject.FindWithTag("Patatas").GetComponent<Patatas>().EmpezarCocinar();
     }
 }
