@@ -21,7 +21,9 @@ public class SceneChanger : MonoBehaviour
     IEnumerator Change(string scene)
     {
         GameObject.FindWithTag("SceneFader").GetComponent<ScreenFader>().FadeIn(1);
+        DialogueManager.Instancia.isOnDialogue = true;
         yield return new WaitForSeconds(1.5f);
+        DialogueManager.Instancia.isOnDialogue = false;
         SceneManager.LoadScene(scene);
     }
 }

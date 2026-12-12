@@ -18,8 +18,13 @@ public class NPCAlcalde : MonoBehaviour
 
     private void OnMouseUp()
     {
-        bool checkforpause = GameObject.FindWithTag("PauseMenu").GetComponent<PausarMenu>().pausado;
-        if(DialogueManager.Instancia.isOnDialogue || checkforpause) return;
+        GameObject menuObject = GameObject.FindWithTag("PauseMenu");
+        PausarMenu pauseMenu = menuObject != null ? menuObject.GetComponent<PausarMenu>() : null;
+
+        bool isPaused = pauseMenu != null && pauseMenu.pausado;
+        bool isOnDialogue = DialogueManager.Instancia != null && DialogueManager.Instancia.isOnDialogue;
+
+        if (isPaused || isOnDialogue) return;
 
         audioSource.PlayOneShot(clip);
         Dialogo dialogoAUsar;
