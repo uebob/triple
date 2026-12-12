@@ -2,6 +2,7 @@ using System.Collections;
 using UnityEngine;
 using TMPro;
 using System;
+using System.Diagnostics;
 
 public class DialogueManager : MonoBehaviour
 {

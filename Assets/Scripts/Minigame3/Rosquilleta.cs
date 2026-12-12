@@ -38,6 +38,13 @@ public class Rosquilleta : MonoBehaviour
     void OnMouseDown()
     {
         if (estaRota) return;
+        GameObject menuObject = GameObject.FindWithTag("PauseMenu");
+        PausarMenu pauseMenu = menuObject != null ? menuObject.GetComponent<PausarMenu>() : null;
+
+        bool isPaused = pauseMenu != null && pauseMenu.pausado;
+        bool isOnDialogue = DialogueManager.Instancia != null && DialogueManager.Instancia.isOnDialogue;
+
+        if (isPaused || isOnDialogue) return;
         
         posicionRatonAnterior = Camera.main.ScreenToWorldPoint(Input.mousePosition);
         estaAmasando = true;
@@ -45,7 +52,15 @@ public class Rosquilleta : MonoBehaviour
 
     void OnMouseDrag()
     {
+        
         if (!estaAmasando || estaRota) return;
+        GameObject menuObject = GameObject.FindWithTag("PauseMenu");
+        PausarMenu pauseMenu = menuObject != null ? menuObject.GetComponent<PausarMenu>() : null;
+
+        bool isPaused = pauseMenu != null && pauseMenu.pausado;
+        bool isOnDialogue = DialogueManager.Instancia != null && DialogueManager.Instancia.isOnDialogue;
+
+        if (isPaused || isOnDialogue) return;
 
         rodillo.SetActive(true);
 
