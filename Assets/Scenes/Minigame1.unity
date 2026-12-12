@@ -287,7 +287,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: daa483738f9167c4b98a443ad7bf552d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NPCInteractivo
-  nombre: ???
+  nombre: Vicent
   dialogoPorDefecto: {fileID: 11400000, guid: 783fbc6384a83c642acf275b3ffd6946, type: 2}
   dialogoMisionCompletada: {fileID: 0}
   sceneChangeName: 
@@ -1019,7 +1019,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: daa483738f9167c4b98a443ad7bf552d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NPCInteractivo
-  nombre: ???
+  nombre: Vicent
   dialogoPorDefecto: {fileID: 11400000, guid: 28db28fe45db6cf4494e2f62acc5cd40, type: 2}
   dialogoMisionCompletada: {fileID: 0}
   sceneChangeName: 
@@ -1304,7 +1304,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: daa483738f9167c4b98a443ad7bf552d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NPCInteractivo
-  nombre: ???
+  nombre: Vicent
   dialogoPorDefecto: {fileID: 11400000, guid: 91acf41de0fee134085cbf46d142f836, type: 2}
   dialogoMisionCompletada: {fileID: 0}
   sceneChangeName: 
@@ -1589,7 +1589,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: daa483738f9167c4b98a443ad7bf552d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NPCInteractivo
-  nombre: ???
+  nombre: Vicent
   dialogoPorDefecto: {fileID: 11400000, guid: 206aac7d8bed9554682e807b13a26d77, type: 2}
   dialogoMisionCompletada: {fileID: 0}
   sceneChangeName: 
@@ -1874,7 +1874,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: daa483738f9167c4b98a443ad7bf552d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NPCInteractivo
-  nombre: ???
+  nombre: Vicent
   dialogoPorDefecto: {fileID: 11400000, guid: 03e7ee60d9ba08d4181bb84a2bb9a800, type: 2}
   dialogoMisionCompletada: {fileID: 0}
   sceneChangeName: 
@@ -2288,7 +2288,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: daa483738f9167c4b98a443ad7bf552d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NPCInteractivo
-  nombre: ???
+  nombre: Vicent
   dialogoPorDefecto: {fileID: 11400000, guid: a11b3392592e79349b34b3ce871b5184, type: 2}
   dialogoMisionCompletada: {fileID: 0}
   sceneChangeName: 
@@ -2697,7 +2697,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: daa483738f9167c4b98a443ad7bf552d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NPCInteractivo
-  nombre: ???
+  nombre: Vicent
   dialogoPorDefecto: {fileID: 11400000, guid: 99ed50897dfe3824cbd31fd316df51e6, type: 2}
   dialogoMisionCompletada: {fileID: 0}
   sceneChangeName: 
@@ -3074,7 +3074,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: daa483738f9167c4b98a443ad7bf552d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NPCInteractivo
-  nombre: ???
+  nombre: Vicent
   dialogoPorDefecto: {fileID: 11400000, guid: d77d7fe2369217748b180be91395f2b8, type: 2}
   dialogoMisionCompletada: {fileID: 0}
   sceneChangeName: 
