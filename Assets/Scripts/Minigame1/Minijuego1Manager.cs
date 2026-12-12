@@ -11,30 +11,40 @@ public class Minijuego1Manager : MonoBehaviour
     public Dialogo dialogoInicial;
     public Dialogo dialogoFinal;
     public Dialogo dialogoPerder;
-    private bool won = false;
+    private bool terminado = false;
+
+    void Start()
+    {
+        DialogueManager.Instancia.IniciarDialogo(dialogoInicial, "Vicent");
+    }
 
     void Update()
     {
         textoVidas.text = "Vidas: " + vidas;
 
-        if(correctas>=objetivos)
-        {
-            if(!won)
-            Win();
-        }
-        if(vidas <= 0)
+        // Si ya terminó, o hay un diálogo abierto, no hacemos nada
+        if (terminado || DialogueManager.Instancia.isOnDialogue) return;
+
+        if (vidas <= 0)
         {
             Lose();
+        }
+        else if (correctas >= objetivos)
+        {
+            Win();
         }
     }
 
     void Win()
     {
-        if(!DialogueManager.Instancia.isOnDialogue)
-        {
-            DialogueManager.Instancia.IniciarDialogo(dialogoFinal, "Vicent", AccionesAlTerminar);
-            won=true;
-        }
+        terminado = true;
+        DialogueManager.Instancia.IniciarDialogo(dialogoFinal, "Vicent", AccionesAlTerminar);
+    }
+
+    void Lose()
+    {
+        terminado = true;
+        DialogueManager.Instancia.IniciarDialogo(dialogoPerder, "Vicent", AccionesAlPerder);
     }
 
     private void AccionesAlTerminar()
@@ -45,15 +55,6 @@ public class Minijuego1Manager : MonoBehaviour
 
     private void AccionesAlPerder()
     {
-        GameObject.FindWithTag("GameManager").GetComponent<SceneChanger>().ChangeScene("SampleScene");
-    }
-
-    void Lose()
-    {
-        DialogueManager.Instancia.IniciarDialogo(dialogoPerder, "Vicent", AccionesAlPerder);
-    }
-    void Start()
-    {
-        DialogueManager.Instancia.IniciarDialogo(dialogoInicial, "Vicent");
+        GameObject.FindWithTag("GameManager").GetComponent<SceneChanger>().ChangeScene("Minigame1");
     }
 }
