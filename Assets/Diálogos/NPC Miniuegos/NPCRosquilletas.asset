@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Dialogo
   lineas:
   - Oh... amasar, amasar...
-  - Como me gusta amasar...
+  - "C\xF3mo me gusta amasar..."
   - "Parece que nos est\xE1s ayudando con las fiestas, \xBFpuedes ayudarme a trabajar estas bolas de masa?"
   - "Antiguamente las rosquilletas se horneaban bien secas para que aguantaran crujientes durante semanas en el fr\xEDo del invierno sin ponerse duras."
   - "\xA1Prep\xE1rate para darles su forma!"
