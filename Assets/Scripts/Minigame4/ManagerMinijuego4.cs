@@ -2,9 +2,9 @@ using UnityEngine;
 using TMPro;
 using UnityEngine.UI;
 using System.Collections;
+
 public class ManagerMinijuego4 : MonoBehaviour
 {
-   
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     public bool cocinado = false;
 
@@ -20,11 +20,11 @@ public class ManagerMinijuego4 : MonoBehaviour
     public Dialogo dialogoIntro;
     public bool actualizar = true;
 
+    private Coroutine cooldownSacar;
 
     void Start()
     {
-         if(!botonSacar.activeSelf) botonSacar.SetActive(true);
-        if(botonRemover.activeSelf) botonRemover.SetActive(false);
+        if (!botonSacar.activeSelf) botonSacar.SetActive(true);
 
         DialogueManager.Instancia.IniciarDialogo(dialogoIntro, "Mercedes", EmpezarTimer);
     }
@@ -33,6 +33,7 @@ public class ManagerMinijuego4 : MonoBehaviour
     {
         DialogueManager.Instancia.IniciarDialogo(dialogoCocinadas, "Mercedes", AccionesAlTerminar);
     }
+
     void Lose(Dialogo dialogo)
     {
         DialogueManager.Instancia.IniciarDialogo(dialogo, "Mercedes", AccionesAlPerder);
@@ -43,34 +44,52 @@ public class ManagerMinijuego4 : MonoBehaviour
         if (cocinado)
         {
             actualizar = false;
-           Win(); 
+            Win();
         }
         else
         {
             Dialogo dialogo = null;
             actualizar = false;
 
-            if(GameObject.FindWithTag("Patatas").GetComponent<Patatas>().estadoActual <= 1) dialogo = dialogoDemasiadoPronto;
-            if(GameObject.FindWithTag("Patatas").GetComponent<Patatas>().estadoActual > 2) dialogo = dialogoQuemadas;
+            if (GameObject.FindWithTag("Patatas").GetComponent<Patatas>().estadoActual <= 1) dialogo = dialogoDemasiadoPronto;
+            if (GameObject.FindWithTag("Patatas").GetComponent<Patatas>().estadoActual > 2) dialogo = dialogoQuemadas;
             Lose(dialogo);
         }
     }
 
     IEnumerator RemoverCount()
     {
-       
         yield return new WaitForSeconds(removerDelay);
         botonSacar.SetActive(false);
-        botonRemover.SetActive(true);
-        
+        cooldownSacar = null;
     }
+
+    private void ReiniciarCooldownSacar()
+    {
+        DetenerCooldownSacar();
+        cooldownSacar = StartCoroutine(RemoverCount());
+    }
+
+    private void DetenerCooldownSacar()
+    {
+        if (cooldownSacar != null)
+        {
+            StopCoroutine(cooldownSacar);
+            cooldownSacar = null;
+        }
+    }
+
     public IEnumerator CorutinaRemover()
     {
+        DetenerCooldownSacar(); // cancela la cuenta anterior nada más hacer clic
         botonRemover.SetActive(false);
         patatas.GetComponent<Patatas>().removerPatatas();
-       yield return new WaitForSeconds(2);
+
+        yield return new WaitForSeconds(2);
+
         botonSacar.SetActive(true);
-        StartCoroutine(RemoverCount());
+        botonRemover.SetActive(true);
+        ReiniciarCooldownSacar(); // empieza de cero
     }
 
     public void Remover()
@@ -91,7 +110,7 @@ public class ManagerMinijuego4 : MonoBehaviour
 
     public void EmpezarTimer()
     {
-        StartCoroutine(RemoverCount());
+        ReiniciarCooldownSacar();
         GameObject.FindWithTag("Patatas").GetComponent<Patatas>().EmpezarCocinar();
     }
 }
