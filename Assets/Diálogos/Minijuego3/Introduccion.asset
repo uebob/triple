@@ -14,4 +14,5 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Dialogo
   lineas:
   - "\xA1Bien! Vamos a amasar las rosquilletas."
+  - "Para amasarlas deber\xE1s frotar la masa hasta que tengan el tama\xF1o que desees."
   - "Arriba tienes una con el tama\xF1o perfecto. Intenta hacerlas parecidas y av\xEDsame cuando est\xE9s listo."

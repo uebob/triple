@@ -3544,7 +3544,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: daa483738f9167c4b98a443ad7bf552d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NPCInteractivo
-  nombre: "se\xF1or naranjas"
+  nombre: Laia
   dialogoPorDefecto: {fileID: 11400000, guid: 20bdc71921fb1394a86cff3db2e42b1e, type: 2}
   dialogoMisionCompletada: {fileID: 11400000, guid: 439f3d5d8b816b44f806778e8e401aa2, type: 2}
   sceneChangeName: Minigame2
@@ -3810,7 +3810,7 @@ AudioSource:
   serializedVersion: 4
   OutputAudioMixerGroup: {fileID: 0}
   m_audioClip: {fileID: 0}
-  m_Resource: {fileID: 8300000, guid: 8790cbb7c881e6c4a88b3eb07af3f949, type: 3}
+  m_Resource: {fileID: 0}
   m_PlayOnAwake: 1
   m_Volume: 1
   m_Pitch: 1

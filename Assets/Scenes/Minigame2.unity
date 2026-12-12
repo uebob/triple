@@ -728,7 +728,8 @@ MonoBehaviour:
   textoNaranjas: {fileID: 531459021}
   naranjas: 0
   dialogoFinal: {fileID: 11400000, guid: ecb29d1fb54a67241b6026a891c44f88, type: 2}
-  stopSpawn: 0
+  dialogoInicial: {fileID: 11400000, guid: c3320184b18a92b43a1e6ac480a96922, type: 2}
+  stopSpawn: 1
 --- !u!1 &1153961304
 GameObject:
   m_ObjectHideFlags: 0

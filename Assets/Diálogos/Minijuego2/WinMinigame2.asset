@@ -13,5 +13,6 @@ MonoBehaviour:
   m_Name: WinMinigame2
   m_EditorClassIdentifier: Assembly-CSharp::Dialogo
   lineas:
-  - esto son naranjas suficientes!
-  - arigato gosaimucho ^w^
+  - "\xA1Guau!, ya has conseguido las naranjas que necesito."
+  - "Gracias a ti porfin podr\xE9 cocinar esta coca malfeta."
+  - "\xA1Voy a ponerme pero ya!"

@@ -1418,6 +1418,7 @@ MonoBehaviour:
   vidas: 3
   correctas: 0
   objetivos: 5
+  dialogoInicial: {fileID: 11400000, guid: 991b0d91bbc005a44af813af96070936, type: 2}
   dialogoFinal: {fileID: 11400000, guid: 5fd388e3174d5024ba1eaafc6d83d2f5, type: 2}
   dialogoPerder: {fileID: 11400000, guid: 46d2291bc4386e949a4767d1dc232e8c, type: 2}
 --- !u!1 &772396709

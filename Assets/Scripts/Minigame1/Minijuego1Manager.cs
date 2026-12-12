@@ -8,6 +8,7 @@ public class Minijuego1Manager : MonoBehaviour
     public int vidas = 3;
     [HideInInspector] public int correctas = 0;
     public int objetivos = 5;
+    public Dialogo dialogoInicial;
     public Dialogo dialogoFinal;
     public Dialogo dialogoPerder;
     private bool won = false;
@@ -50,5 +51,9 @@ public class Minijuego1Manager : MonoBehaviour
     void Lose()
     {
         DialogueManager.Instancia.IniciarDialogo(dialogoPerder, "MINIJUEGOMANAGER1", AccionesAlPerder);
+    }
+    void Start()
+    {
+        DialogueManager.Instancia.IniciarDialogo(dialogoInicial, "MINIJUEGOMANAGER1");
     }
 }
