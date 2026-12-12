@@ -12,6 +12,14 @@ public class VerdiuraInteractuable : MonoBehaviour
 
     private void OnMouseUp()
     {
+        GameObject menuObject = GameObject.FindWithTag("PauseMenu");
+        PausarMenu pauseMenu = menuObject != null ? menuObject.GetComponent<PausarMenu>() : null;
+
+        bool isPaused = pauseMenu != null && pauseMenu.pausado;
+        bool isOnDialogue = DialogueManager.Instancia != null && DialogueManager.Instancia.isOnDialogue;
+
+        if (isPaused || isOnDialogue) return;
+        
         if(!esCorrecta) manager.vidas--;
         else manager.correctas++;
         
