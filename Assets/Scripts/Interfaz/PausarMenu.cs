@@ -7,18 +7,23 @@ public class PausarMenu : MonoBehaviour
     public GameObject pauseButton;
     AudioSource audioSource;
     public AudioClip clip;
+    public bool pausado;
     void Start()
     {
         audioSource = gameObject.GetComponent<AudioSource>();
+        pausado = false;
     }
 
     public void PausarGame()
     {
+        if(DialogueManager.Instancia.isOnDialogue ) return;
         audioSource.PlayOneShot(clip);
 
         pauseButton.SetActive(false);
 
         pauseMenu.SetActive(true);
+
+        pausado = true;
     }
 
     public void SeguirGame()
@@ -26,7 +31,7 @@ public class PausarMenu : MonoBehaviour
         
         audioSource.PlayOneShot(clip);
         pauseButton.SetActive(true);
-
+        pausado = false;
         pauseMenu.SetActive(false);
     }
 

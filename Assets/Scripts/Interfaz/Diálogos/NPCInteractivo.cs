@@ -22,7 +22,8 @@ public class NPCInteractivo : MonoBehaviour
 
     private void OnMouseUp()
     {
-        if(DialogueManager.Instancia.isOnDialogue) return;
+        bool checkforpause = GameObject.FindWithTag("PauseMenu").GetComponent<PausarMenu>().pausado;
+        if(DialogueManager.Instancia.isOnDialogue || checkforpause) return;
 
         audioSource.PlayOneShot(clip);
 

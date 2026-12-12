@@ -13,6 +13,7 @@ TagManager:
   - Rosquilleta
   - SceneFader
   - Patatas
+  - PauseMenu
   layers:
   - Default
   - TransparentFX

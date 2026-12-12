@@ -16,7 +16,9 @@ public class HoverScaling : MonoBehaviour
 
     void Update()
     {
-        if(DialogueManager.Instancia.isOnDialogue) return;
+        bool checkforpause = GameObject.FindWithTag("PauseMenu").GetComponent<PausarMenu>().pausado;
+        if(DialogueManager.Instancia.isOnDialogue || checkforpause) return;
+        
         transform.localScale = Vector3.Lerp(transform.localScale, targetScale, Time.deltaTime * speed);
     }
 

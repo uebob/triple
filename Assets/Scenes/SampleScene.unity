@@ -3175,7 +3175,7 @@ GameObject:
   - component: {fileID: 1191166024}
   m_Layer: 5
   m_Name: Interfaz
-  m_TagString: Untagged
+  m_TagString: PauseMenu
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -3282,6 +3282,7 @@ MonoBehaviour:
   pauseMenu: {fileID: 2047017043}
   pauseButton: {fileID: 1951273376}
   clip: {fileID: 8300000, guid: 84572319038bc62439e0f03fb332705a, type: 3}
+  pausado: 0
 --- !u!82 &1191166024
 AudioSource:
   m_ObjectHideFlags: 0
@@ -4999,7 +5000,7 @@ GameObject:
   - component: {fileID: 2047017045}
   m_Layer: 5
   m_Name: MenuaPausa
-  m_TagString: Untagged
+  m_TagString: PauseMenu
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
