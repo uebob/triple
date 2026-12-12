@@ -9,11 +9,12 @@ public class Minigame3Manager : MonoBehaviour
     public Dialogo dialogoGanado;
     public Dialogo dialogoIntro;
     private bool won = false;
+    bool preparado = false;
 
     void Start()
     {
         prefabRosquilletas = GameObject.FindGameObjectsWithTag("Rosquilleta");
-        DialogueManager.Instancia.IniciarDialogo(dialogoIntro, "Ximo");
+        DialogueManager.Instancia.IniciarDialogo(dialogoIntro, "Ximo", Comenzar);
     }
 
     public void Cocinar()
@@ -27,6 +28,7 @@ public class Minigame3Manager : MonoBehaviour
 
     bool PuedeCocinar()
     {
+        if(!preparado) return false;
         bool checkedfornolistas = false;
 
         Rosquilleta rosquilleta;
@@ -47,7 +49,7 @@ public class Minigame3Manager : MonoBehaviour
             rosquilleta = prefabRosquilleta.GetComponent<Rosquilleta>();   
             if(!rosquilleta.estaLista && !checkedfornolistas)
             {
-                DialogueManager.Instancia.IniciarDialogo(dialogoFaltaAmasar, "CAMBIAR DESDE MINIGAMEMANAGER3", null);
+                DialogueManager.Instancia.IniciarDialogo(dialogoFaltaAmasar, "Ximo", null);
                 veredicto=false;
                 checkedfornolistas = true;
             }
@@ -75,5 +77,10 @@ public class Minigame3Manager : MonoBehaviour
     {
         GameObject.FindWithTag("GameManager").GetComponent<GameManager>().completados[2] = true;
         GameObject.FindWithTag("GameManager").GetComponent<SceneChanger>().ChangeScene("SampleScene");
+    }
+
+    private void Comenzar()
+    {
+        preparado = true;
     }
 }
