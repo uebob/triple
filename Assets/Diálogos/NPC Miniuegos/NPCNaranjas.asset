@@ -13,6 +13,7 @@ MonoBehaviour:
   m_Name: NPCNaranjas
   m_EditorClassIdentifier: Assembly-CSharp::Dialogo
   lineas:
-  - ohayo!!!! nceesito naranjas para hacer una coca malfeta
-  - cogelas!!! siiiiii
-  - a tope
+  - Buff..., no se si me va a dar tiempo a preparar la receta que tenia pensada para hoy...
+  - "Quiero hornear una coca malfeta, un bizcocho esponjoso t\xEDpico de nuestra tierra que lleva zumo y ralladura de naranja fresca. "
+  - "Las naranjas de aqu\xED son famosas por su dulzor gracias al clima mediterr\xE1neo. \xBFMe ayudas a recogerlas del huerto mientras preparo el horno?"
+  - "\xA1Prep\xE1rate para sudar la gota gorda!"

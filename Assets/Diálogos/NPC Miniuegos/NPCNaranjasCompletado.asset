@@ -13,6 +13,6 @@ MonoBehaviour:
   m_Name: NPCNaranjasCompletado
   m_EditorClassIdentifier: Assembly-CSharp::Dialogo
   lineas:
-  - rgaciaisisiisiis
-  - erwrerweeqreqreqrwerw
-  - erwreqerreqwerw
+  - "Agradecemos un mont\xF3n tu ayuda."
+  - 'Gracias a ti he podido preparar mi coca. '
+  - "\xA1Espero que le encante a todos! "

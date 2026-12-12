@@ -26,16 +26,16 @@ public class ManagerMinijuego4 : MonoBehaviour
          if(!botonSacar.activeSelf) botonSacar.SetActive(true);
         if(botonRemover.activeSelf) botonRemover.SetActive(false);
 
-        DialogueManager.Instancia.IniciarDialogo(dialogoIntro, "MINIJUEGOMANAGER1", EmpezarTimer);
+        DialogueManager.Instancia.IniciarDialogo(dialogoIntro, "Mercedes", EmpezarTimer);
     }
 
     void Win()
     {
-        DialogueManager.Instancia.IniciarDialogo(dialogoCocinadas, "MINIJUEGOMANAGER1", AccionesAlTerminar);
+        DialogueManager.Instancia.IniciarDialogo(dialogoCocinadas, "Mercedes", AccionesAlTerminar);
     }
     void Lose(Dialogo dialogo)
     {
-        DialogueManager.Instancia.IniciarDialogo(dialogo, "MINIJUEGOMANAGER1", AccionesAlPerder);
+        DialogueManager.Instancia.IniciarDialogo(dialogo, "Mercedes", AccionesAlPerder);
     }
 
     public void Sacar()

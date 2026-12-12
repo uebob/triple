@@ -625,7 +625,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: daa483738f9167c4b98a443ad7bf552d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NPCInteractivo
-  nombre: "se\xF1or rosquilletas"
+  nombre: Ximo
   dialogoPorDefecto: {fileID: 11400000, guid: 611a5e536267f7249a3e048584b67c94, type: 2}
   dialogoMisionCompletada: {fileID: 11400000, guid: 27cb8cac970da39438a44fcd05324c22, type: 2}
   sceneChangeName: Minigame3
@@ -746,7 +746,7 @@ Transform:
   m_GameObject: {fileID: 264103838}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -20.46, y: -1.31, z: 0}
+  m_LocalPosition: {x: 20.36, y: -1.31, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -2174,7 +2174,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: daa483738f9167c4b98a443ad7bf552d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NPCInteractivo
-  nombre: "se\xF1or paella"
+  nombre: Vicent
   dialogoPorDefecto: {fileID: 11400000, guid: 544e878d21e60a74f9a36fb8c8595197, type: 2}
   dialogoMisionCompletada: {fileID: 11400000, guid: 1b204728ec087e941ac76c1b2d05a5de, type: 2}
   sceneChangeName: Minigame1
@@ -4331,7 +4331,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: daa483738f9167c4b98a443ad7bf552d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NPCInteractivo
-  nombre: "se\xF1ora patata"
+  nombre: Mercedes
   dialogoPorDefecto: {fileID: 11400000, guid: dc759e847ddde8649866dd3c9181a44f, type: 2}
   dialogoMisionCompletada: {fileID: 11400000, guid: 0a5a046cce1e1cd4094431df839f3855, type: 2}
   sceneChangeName: Minigame4
@@ -4452,7 +4452,7 @@ Transform:
   m_GameObject: {fileID: 1492832302}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 16.37, y: -1.83, z: 0}
+  m_LocalPosition: {x: -22.3, y: -1.42, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -5400,7 +5400,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8c4f3efd4b618cd40b31ff2571a086f4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NPCAlcalde
-  nombre: alcalde
+  nombre: Alcalde
   dialogoPorDefecto: {fileID: 11400000, guid: a677ce001836152498ac45a7299522fb, type: 2}
   dialogoFinal: {fileID: 11400000, guid: 0a86ae1be8db7c64ca8a62c2984ac174, type: 2}
   sceneChangeName: FinalScene

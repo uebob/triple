@@ -13,6 +13,7 @@ MonoBehaviour:
   m_Name: NPCPataquetes
   m_EditorClassIdentifier: Assembly-CSharp::Dialogo
   lineas:
-  - "soy una se\xF1ora mayor."
+  - "Buenas j\xF3ven, he o\xEDdo que estas ayudando a la gente con sus recetas."
   - vigilame las patatas
-  - vamos!!!!!
+  - "El secreto est\xE1 en removerlo todo sacudiendo la cazuela de barro sin usar cuchara. \xBFMe ayudas a remover y sacar las patatas?"
+  - 

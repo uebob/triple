@@ -32,7 +32,7 @@ public class Minijuego1Manager : MonoBehaviour
     {
         if(!DialogueManager.Instancia.isOnDialogue)
         {
-            DialogueManager.Instancia.IniciarDialogo(dialogoFinal, "MINIJUEGOMANAGER1", AccionesAlTerminar);
+            DialogueManager.Instancia.IniciarDialogo(dialogoFinal, "Vicent", AccionesAlTerminar);
             won=true;
         }
     }
@@ -50,10 +50,10 @@ public class Minijuego1Manager : MonoBehaviour
 
     void Lose()
     {
-        DialogueManager.Instancia.IniciarDialogo(dialogoPerder, "MINIJUEGOMANAGER1", AccionesAlPerder);
+        DialogueManager.Instancia.IniciarDialogo(dialogoPerder, "Vicent", AccionesAlPerder);
     }
     void Start()
     {
-        DialogueManager.Instancia.IniciarDialogo(dialogoInicial, "MINIJUEGOMANAGER1");
+        DialogueManager.Instancia.IniciarDialogo(dialogoInicial, "Vicent");
     }
 }

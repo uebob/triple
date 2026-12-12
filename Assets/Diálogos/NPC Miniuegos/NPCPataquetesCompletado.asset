@@ -13,6 +13,5 @@ MonoBehaviour:
   m_Name: NPCPataquetesCompletado
   m_EditorClassIdentifier: Assembly-CSharp::Dialogo
   lineas:
-  - gracias
-  - wgrearg
-  - warefsbgerweafsbgf
+  - Me has sido de gran ayuda.
+  - "\xA1Gracias a ti las patatas han salido perfecto!"
