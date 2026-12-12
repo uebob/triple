@@ -13,6 +13,5 @@ MonoBehaviour:
   m_Name: NPCRosquilletasCompletado
   m_EditorClassIdentifier: Assembly-CSharp::Dialogo
   lineas:
-  - gracias
-  - koven
-  - afdsghnjmgk,hl
+  - "Me has sorprendido con tu t\xE9cnica."
+  - "\xA1Eres todo un maestro amasando!"

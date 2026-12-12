@@ -13,5 +13,5 @@ MonoBehaviour:
   m_Name: DialogoQuemadas
   m_EditorClassIdentifier: Assembly-CSharp::Dialogo
   lineas:
-  - se te han quemado.
-  - NOOOOOOOOOO
+  - Buah, se han quemado las patatas.
+  - "Ser\xE1 mejor que volvamos a empezar."

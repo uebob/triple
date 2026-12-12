@@ -13,5 +13,5 @@ MonoBehaviour:
   m_Name: DialogoDemasiaodPronto
   m_EditorClassIdentifier: Assembly-CSharp::Dialogo
   lineas:
-  - aun no.
-  - muy MALLL
+  - "Ups... Creo que todav\xEDa les falta un poco m\xE1s de tiempo."
+  - "Ser\xE1 mejor que pruebes otra vez."

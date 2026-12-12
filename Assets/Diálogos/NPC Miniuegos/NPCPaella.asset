@@ -13,6 +13,7 @@ MonoBehaviour:
   m_Name: NPCPaella
   m_EditorClassIdentifier: Assembly-CSharp::Dialogo
   lineas:
-  - "ohayo!!!! nceesito hacer una paella \xF1am\xF1am!!"
-  - ayudame a escoger las verduras... porfi
-  - uwu
+  - "\xBFQue tal est\xE1s?"
+  - "En pleno invierno apetece much\xEDsimo encender el fuego y reunir a la gente alrededor de una buena paella."
+  - "Tengo todos los ingredientes aqu\xED reunidos."
+  - "Tambi\xE9n tengo la le\xF1a de naranjo lista para lograr un buen socarrat. \xBFMe ayudas a seleccionar los ingredientes mientras preparo el fuego?"

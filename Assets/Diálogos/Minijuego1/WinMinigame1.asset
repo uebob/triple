@@ -13,5 +13,5 @@ MonoBehaviour:
   m_Name: WinMinigame1
   m_EditorClassIdentifier: Assembly-CSharp::Dialogo
   lineas:
-  - perfecto1!!!! TENEMOS TODAS LAS FRUTAS SIIIII
-  - a tomar por culo
+  - "\xA1Perfecto! Ya est\xE1n todos los ingredientes que tocan."
+  - "\xA1La paella va a quedar fet\xE9n!"

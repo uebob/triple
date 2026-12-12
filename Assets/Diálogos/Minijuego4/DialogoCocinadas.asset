@@ -13,5 +13,5 @@ MonoBehaviour:
   m_Name: DialogoCocinadas
   m_EditorClassIdentifier: Assembly-CSharp::Dialogo
   lineas:
-  - estan sugoi perfectas mmm
-  - arigatoooooooooo o o o o o o o o o o ooooooooooo
+  - "\xA1Incre\xEDble! Las has sacado en su punto perfecto."
+  - "Voy a seguir con la receta, \xA1Agradezco much\xEDsimo tu ayuda!"

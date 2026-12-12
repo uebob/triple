@@ -13,6 +13,5 @@ MonoBehaviour:
   m_Name: NPCPaellaCompletado
   m_EditorClassIdentifier: Assembly-CSharp::Dialogo
   lineas:
-  - arigato!!!!!
-  - efsrferg
-  - efrgsrfrgsfergs
+  - La paella ha salido estupenda la verdad.
+  - "\xA1Has sido de gran ayuda para m\xED!"
