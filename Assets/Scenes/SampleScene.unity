@@ -176,7 +176,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: Rosquilletas
+  m_text: 'Ximo: farinetes'
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 35e454a801464a54cb5388bf0e6a575b, type: 2}
   m_sharedMaterial: {fileID: 3050775303652504532, guid: 35e454a801464a54cb5388bf0e6a575b, type: 2}
@@ -1109,7 +1109,7 @@ Transform:
   m_GameObject: {fileID: 387438271}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 35.93, y: 0, z: 0}
+  m_LocalPosition: {x: 35.971, y: 0, z: 0}
   m_LocalScale: {x: 0.46443266, y: 0.46443266, z: 0.46443266}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -2837,7 +2837,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: Naranjas
+  m_text: 'Laia: coca malfeta'
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 35e454a801464a54cb5388bf0e6a575b, type: 2}
   m_sharedMaterial: {fileID: 3050775303652504532, guid: 35e454a801464a54cb5388bf0e6a575b, type: 2}
@@ -3323,7 +3323,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: 'Paella '
+  m_text: 'Vicent: paella'
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 35e454a801464a54cb5388bf0e6a575b, type: 2}
   m_sharedMaterial: {fileID: 3050775303652504532, guid: 35e454a801464a54cb5388bf0e6a575b, type: 2}
@@ -5990,7 +5990,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: Patatas
+  m_text: 'Mercedes: pataques'
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 35e454a801464a54cb5388bf0e6a575b, type: 2}
   m_sharedMaterial: {fileID: 3050775303652504532, guid: 35e454a801464a54cb5388bf0e6a575b, type: 2}

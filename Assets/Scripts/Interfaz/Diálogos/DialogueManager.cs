@@ -68,6 +68,8 @@ public class DialogueManager : MonoBehaviour
 
     private void MostrarRetrato(Sprite retrato)
     {
+        if (imagenRetrato == null) return;
+
         imagenRetrato.sprite = retrato;
         imagenRetrato.preserveAspect = true;
         imagenRetrato.gameObject.SetActive(retrato != null);
