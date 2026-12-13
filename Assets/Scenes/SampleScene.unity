@@ -5831,7 +5831,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8c4f3efd4b618cd40b31ff2571a086f4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NPCAlcalde
-  nombre: Alcalde
+  nombre: Alcaldesa
   dialogoPorDefecto: {fileID: 11400000, guid: a677ce001836152498ac45a7299522fb, type: 2}
   dialogoFinal: {fileID: 11400000, guid: 0a86ae1be8db7c64ca8a62c2984ac174, type: 2}
   sceneChangeName: FinalScene
