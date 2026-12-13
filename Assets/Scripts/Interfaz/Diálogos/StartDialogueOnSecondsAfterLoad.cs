@@ -17,7 +17,10 @@ public class StartDialogueOnSecondsAfterLoad : MonoBehaviour
     IEnumerator StartDialogue(float sec)
     {
         if(!isEndingSequence)
-        GameObject.FindWithTag("GameManager").GetComponent<Timer>().StartTimer();
+        {
+            GameObject.FindWithTag("GameManager").GetComponent<Timer>().ResetTimer();
+            GameObject.FindWithTag("GameManager").GetComponent<Timer>().StartTimer();
+        }
         else
         GameObject.FindWithTag("GameManager").GetComponent<Timer>().StopTimer();
 

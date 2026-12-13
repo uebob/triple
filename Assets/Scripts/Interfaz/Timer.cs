@@ -8,7 +8,7 @@ using UnityEngine.InputSystem;
 public class Timer : MonoBehaviour
 {
     [SerializeField] private TMP_Text timerText;
-    [SerializeField] private GameObject timerPanel; // el Image padre del texto
+    [SerializeField] public GameObject timerPanel; // el Image padre del texto
     [SerializeField] private bool startOnAwake = false;
 
     private float elapsedTime;

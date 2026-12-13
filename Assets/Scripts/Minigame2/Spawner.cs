@@ -31,7 +31,7 @@ public class Spawner : MonoBehaviour
     {
         
         int i = Random.Range(0, 10);
-
+        if(GameObject.FindWithTag("GameManager").GetComponent<Timer>().timerPanel.activeSelf) i = 0;
         if(i > 8)
         {
             i = 2;
