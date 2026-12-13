@@ -13,5 +13,10 @@ MonoBehaviour:
   m_Name: Final
   m_EditorClassIdentifier: Assembly-CSharp::Dialogo
   lineas:
-  - esto es el final del juego
-  - 'creditos: grupo 3'
+  - "\xA1Mirad qu\xE9 mesa tan espectacular nos ha quedado!"
+  - "\xA1Qu\xE9 maravilla ver a todo el pueblo reunido esta noche alrededor de la mesa para entrar en calor!"
+  - "Tenemos paella valenciana, pataques al tombet, farinetes reci\xE9n horneadas y coca malfeta de postre."
+  - "La gastronom\xEDa tradicional no son solo recetas: es la historia de nuestra tierra, el aprovechamiento de los productos de temporada y la cultura que pasa de generaci\xF3n en generaci\xF3n."
+  - "Sin tu ayuda esta fiesta no habr\xEDa sido posible. \xA1Brindemos por nuestra tierra y por una gran noche!"
+  - "\xA1Gracias por ayudarnos a mantener vivas nuestras tradiciones!"
+  retrato: {fileID: 0}
