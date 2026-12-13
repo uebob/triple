@@ -13,6 +13,8 @@ MonoBehaviour:
   m_Name: Intro
   m_EditorClassIdentifier: Assembly-CSharp::Dialogo
   lineas:
-  - esta es la introduccion al juego
-  - un tio malvado quieroe cargarse las fiestas de tu pueblo
-  - detenlo! a tope!
+  - "\xA1Hola! Qu\xE9 alegr\xEDa verte por aqu\xED. Esta noche celebramos una fiesta en honor a nuestras recetas m\xE1s tradicionales."
+  - "Frente a los productos ultraprocesados de las grandes cadenas, llenos de aditivos y az\xFAcares, nuestra cocina apuesta por alimentos frescos, naturales y de temporada."
+  - "Desde el arroz de la paella hasta las naranjas reci\xE9n cogidas del huerto, cada plato de hoy es un ejemplo de alimentaci\xF3n saludable y sostenible."
+  - "Los vecinos necesitan ayuda para recolectar ingredientes y preparar las recetas antes de que caiga la noche. \xA1Ve a ayudarles y descubre los secretos de cada plato!"
+  retrato: {fileID: 0}
