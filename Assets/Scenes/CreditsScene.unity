@@ -1600,7 +1600,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "Rub\xE9n Navarro L\xF3pez: programaci\xF3n y sonido\nJavier Mart\xEDnez Agost: programaci\xF3n\nAnnika Vivienne Dieckmann: arte y dise\xF1o\nVanessa Carolina Broege Salazar: arte y dise\xF1o"
+  m_text: "Rub\xE9n Navarro L\xF3pez: programaci\xF3n y sonido\nJavier Mart\xEDnez Agost: programaci\xF3n y direcci\xF3n\nAnnika Vivienne Dieckmann: arte y dise\xF1o\nVanessa Carolina Broege Salazar: arte y dise\xF1o"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 35e454a801464a54cb5388bf0e6a575b, type: 2}
   m_sharedMaterial: {fileID: 3050775303652504532, guid: 35e454a801464a54cb5388bf0e6a575b, type: 2}
