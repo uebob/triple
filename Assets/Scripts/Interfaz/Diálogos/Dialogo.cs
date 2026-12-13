@@ -5,4 +5,5 @@ public class Dialogo : ScriptableObject
 {
     [TextArea(3, 10)]
     public string[] lineas;
+    public Sprite retrato;
 }

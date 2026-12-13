@@ -1,80 +1,84 @@
-using System.Collections;
-using UnityEngine;
-using TMPro;
 using System;
-using System.Diagnostics;
+using System.Collections;
+using TMPro;
+using UnityEngine;
+using UnityEngine.UI;
 
 public class DialogueManager : MonoBehaviour
 {
     public static DialogueManager Instancia;
 
-
+    [Header("UI")]
     public GameObject panelDialogo;
     public TextMeshProUGUI textoDialogo;
     public TextMeshProUGUI textoNombre;
+    public Image imagenRetrato;
+
+    [Header("Escritura")]
     public float velocidadEscritura = 0.05f;
 
+    [Header("Audio")]
+    public AudioClip clip;
+    public float pitchMinimo = 0.9f;
+    public float pitchMaximo = 1.1f;
+
+    public bool isOnDialogue = false;
+
+    private AudioSource audioSource;
     private string[] lineasActuales;
     private int indiceLinea;
     private bool escribiendo;
     private Action onDialogoTerminado;
-    public bool isOnDialogue = false;
-
-    AudioSource audioSource;
-    public AudioClip clip;
-
-    // Rango del pitch aleatorio
-    public float pitchMinimo = 0.9f;
-    public float pitchMaximo = 1.1f;
-
-    void Start()
-    {
-        audioSource = gameObject.GetComponent<AudioSource>();
-    }
 
     private void Awake()
     {
         if (Instancia == null) Instancia = this;
-        else Destroy(gameObject);
-    }
+        else
+        {
+            Destroy(gameObject);
+            return;
+        }
 
-    public void IniciarDialogo(Dialogo dialogo, string nombre, Action callbackFinal = null)
-    {
-        isOnDialogue = true; 
-        
-        lineasActuales = dialogo.lineas;
-        textoNombre.text = nombre;
-        onDialogoTerminado = callbackFinal;
-        indiceLinea = 0;
-        
-        panelDialogo.SetActive(true);
-        StartCoroutine(EscribirLinea());
+        audioSource = GetComponent<AudioSource>();
     }
 
     private void Update()
     {
-        if (panelDialogo.activeInHierarchy && Input.GetMouseButtonDown(0))
-        {
-            if (escribiendo)
-            {
-                //dar clic salta al final
-                StopAllCoroutines();
-                textoDialogo.text = lineasActuales[indiceLinea];
-                escribiendo = false;
-            }
-            else
-            {
-                SiguienteLinea();
-            }
-        }
+        if (!panelDialogo.activeInHierarchy || !Input.GetMouseButtonDown(0)) return;
+
+        if (escribiendo) CompletarLinea();
+        else SiguienteLinea();
+    }
+
+    public void IniciarDialogo(Dialogo dialogo, string nombre, Action callbackFinal = null)
+    {
+        StopAllCoroutines(); // por si había otro diálogo escribiéndose
+
+        isOnDialogue = true;
+        lineasActuales = dialogo.lineas;
+        indiceLinea = 0;
+        onDialogoTerminado = callbackFinal;
+
+        textoNombre.text = nombre;
+        MostrarRetrato(dialogo.retrato);
+
+        panelDialogo.SetActive(true);
+        StartCoroutine(EscribirLinea());
+    }
+
+    private void MostrarRetrato(Sprite retrato)
+    {
+        imagenRetrato.sprite = retrato;
+        imagenRetrato.preserveAspect = true;
+        imagenRetrato.gameObject.SetActive(retrato != null);
     }
 
     private IEnumerator EscribirLinea()
     {
         escribiendo = true;
         textoDialogo.text = "";
-        
-        foreach (char letra in lineasActuales[indiceLinea].ToCharArray())
+
+        foreach (char letra in lineasActuales[indiceLinea])
         {
             textoDialogo.text += letra;
 
@@ -83,7 +87,15 @@ public class DialogueManager : MonoBehaviour
 
             yield return new WaitForSeconds(velocidadEscritura);
         }
-        
+
+        escribiendo = false;
+    }
+
+    //dar clic mientras escribe salta al final de la línea
+    private void CompletarLinea()
+    {
+        StopAllCoroutines();
+        textoDialogo.text = lineasActuales[indiceLinea];
         escribiendo = false;
     }
 
@@ -91,16 +103,15 @@ public class DialogueManager : MonoBehaviour
     {
         indiceLinea++;
 
-        if (indiceLinea < lineasActuales.Length)
-        {
-            StartCoroutine(EscribirLinea());
-        }
-        else
-        {
-            panelDialogo.SetActive(false);
-            //ejecuta codigo remoto
-            isOnDialogue = false;
-            onDialogoTerminado?.Invoke();
-        }
+        if (indiceLinea < lineasActuales.Length) StartCoroutine(EscribirLinea());
+        else TerminarDialogo();
+    }
+
+    private void TerminarDialogo()
+    {
+        panelDialogo.SetActive(false);
+        imagenRetrato.gameObject.SetActive(false);
+        isOnDialogue = false;
+        onDialogoTerminado?.Invoke();
     }
 }

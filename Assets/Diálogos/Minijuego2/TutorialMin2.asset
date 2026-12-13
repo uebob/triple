@@ -17,3 +17,4 @@ MonoBehaviour:
   - "Ir\xE1n cayendo del \xE1rbol y tendr\xE1s que mover la cesta para recogerlas."
   - "Solo necesitamos 15, pero cuidado con las que est\xE1n podridas porque restar\xE1n progreso."
   - "\xA1En marcha!"
+  retrato: {fileID: 452811399852043207, guid: b2871e0d03d03254d9770e79aeaaa485, type: 3}
