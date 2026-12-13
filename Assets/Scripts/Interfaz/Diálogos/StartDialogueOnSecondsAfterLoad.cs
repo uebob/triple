@@ -25,6 +25,6 @@ public class StartDialogueOnSecondsAfterLoad : MonoBehaviour
         if(!isEndingSequence)
         GameObject.FindWithTag("GameManager").GetComponent<SceneChanger>().ChangeScene("SampleScene");
         else
-        GameObject.FindWithTag("GameManager").GetComponent<SceneChanger>().ChangeScene("MainMenu");
+        GameObject.FindWithTag("GameManager").GetComponent<SceneChanger>().ChangeScene("CreditsScene");
     }
 }
